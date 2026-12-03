@@ -91,29 +91,3 @@ A collaborative software project exploring application development and user inte
 
 **Focus:** Full-Stack Development · Application Architecture
 
----
-
-## GitHub Analytics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=k-r-i-s-h-7&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=k-r-i-s-h-7&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=k-r-i-s-h-7&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## Let's Connect
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/k-r-i-s-h-7)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-
-**Always interested in building, learning, and collaborating on interesting engineering problems.**
-
-</div>
