@@ -57,37 +57,4 @@ Building intelligent applications, AI-powered products, and scalable backend sys
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
----
-
-## Featured Projects
-
-### 🤖 [ResumeForge](https://github.com/k-r-i-s-h-7/Resume_Forge)
-
-An AI-powered resume creation platform featuring LaTeX resume generation, ATS evaluation, GitHub integration, deployment workflows, and an AI assistant.
-
-**Focus:** Full-stack development · LLM integration · React · React Native
-
-### 🍽️ [Food Vista](https://github.com/k-r-i-s-h-7/Food-Vista)
-
-A food analysis application exploring computer vision techniques for food detection, segmentation, and nutritional estimation.
-
-**Focus:** Computer Vision · Object Detection · Image Segmentation · Deep Learning
-
-### 🌱 [Agritech](https://github.com/k-r-i-s-h-7/Agritech)
-
-An agricultural technology application with AI-assisted plant disease analysis, authentication, and interactive agricultural features.
-
-**Focus:** AI Integration · Node.js · Supabase · Full-Stack Development
-
-### ✈️ [Travel Itinerary Planner](https://github.com/k-r-i-s-h-7/Itinerary_Planner)
-
-A travel planning project focused on coordinating itinerary data and building structured travel workflows.
-
-**Focus:** Backend Engineering · Data Processing · System Design
-
-### 🧩 [Collabify](https://github.com/k-r-i-s-h-7/Collabify)
-
-A collaborative software project exploring application development and user interaction.
-
-**Focus:** Full-Stack Development · Application Architecture
 
